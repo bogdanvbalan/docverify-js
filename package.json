@@ -1,0 +1,38 @@
+{
+  "name": "docverify",
+  "version": "1.0.0",
+  "description": "JavaScript/TypeScript SDK for the DocVerify document verification API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "docverify",
+    "verification",
+    "nli",
+    "hallucination-detection",
+    "ai-safety"
+  ],
+  "author": "Bogdan Balan <bogdan.v.balan@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bogdanvbalan/docverify-js"
+  },
+  "bugs": {
+    "url": "https://github.com/bogdanvbalan/docverify-js/issues"
+  },
+  "homepage": "https://docverify.dev",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.3.0",
+    "vitest": "^4.0.18"
+  }
+}
